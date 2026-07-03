@@ -5,4 +5,4 @@
 
 
 # 리뷰 / 데일리 회고
-[리뷰/데일리 회고](https://speckle-capricorn-80d.notion.site/391521d6754780dbb964dc4c21b19d54?pvs=73)
+[리뷰 / 데일리 회고](https://speckle-capricorn-80d.notion.site/391521d6754780dbb964dc4c21b19d54?pvs=73)
