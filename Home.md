@@ -10,5 +10,5 @@
 
 
 # 개인 위키
-[1주차 개인 위키](https://speckle-capricorn-80d.notion.site/1-390521d6754780bca04bde5e1df89ade?source=copy_link)
+[1주차 개인 위키](https://speckle-capricorn-80d.notion.site/1-390521d6754780bca04bde5e1df89ade?source=copy_link) <br>
 [2주차 개인 위키](https://speckle-capricorn-80d.notion.site/2-395521d675478065a383fa87c6426737?source=copy_link)
