@@ -1,5 +1,5 @@
 # 과제
-[과제](https://github.com/ho44013/softeer8th_wiki/wiki/%EA%B3%BC%EC%A0%9C)
+[과제](https://github.com/ho44013/softeer8th_wiki/wiki/Missions)
 
 
 # 리뷰 / 데일리 회고
