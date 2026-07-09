@@ -7,3 +7,6 @@
 
 # 팀 위키
 [1주차 팀 위키](https://github.com/ho44013/softeer8th_wiki/blob/main/team_wiki/W1.md)
+
+
+# 개인 위키
